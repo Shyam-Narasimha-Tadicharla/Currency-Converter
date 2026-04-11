@@ -88,18 +88,11 @@ currency-converter/
 etc...
 *(More can be added easily by extending the rates object in `index.js`)*
 
-## What I Learned
-
-- Working with JavaScript objects as lookup tables for data
-- Performing arithmetic conversions and formatting output with `toFixed()`
-- Handling dropdown `change` events and input `keyup` events together
-- Building a functional, real-world utility tool with just HTML, CSS, and JS
-
 ## Author
 
-**Cun**
-- GitHub: [@your-github](https://github.com/Shyam-Narasimha-Tadicharla)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-linkedin)
+**Shyam**
+- GitHub: [GitHub](https://github.com/Shyam-Narasimha-Tadicharla)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/shyam-narasimha-tadicharla-750b6727a/)
 
 ---
 ⭐ If this helped you practice DOM manipulation, give it a star!

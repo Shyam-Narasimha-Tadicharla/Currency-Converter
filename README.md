@@ -6,7 +6,7 @@ A simple, clean browser-based currency converter built with HTML, CSS, and vanil
 
 ## Preview
 
-![Currency Converter Preview](./preview.png)
+![Currency Converter Preview](./image.png)
 
 ## Features
 

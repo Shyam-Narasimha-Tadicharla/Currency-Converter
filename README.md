@@ -2,7 +2,7 @@
 
 A simple, clean browser-based currency converter built with HTML, CSS, and vanilla JavaScript. Enter an amount, select the source and target currencies, and get an instant converted result — no page reload required.
 
-🔗 **Live Demo**: [Try it here](https://your-deployment-link.com)
+🔗 **Live Demo**: [Try it here](https://shyam-narasimha-tadicharla.github.io/currency-converter/)
 
 ## Preview
 
@@ -35,7 +35,7 @@ A simple, clean browser-based currency converter built with HTML, CSS, and vanil
 ## Getting Started
 
 ### Option 1 — Use Live
-Visit: [your-deployment-link.com](https://your-deployment-link.com)
+Visit: [your-deployment-link.com](https://shyam-narasimha-tadicharla.github.io/currency-converter/)
 
 ### Option 2 — Run Locally
 
@@ -98,7 +98,7 @@ etc...
 ## Author
 
 **Cun**
-- GitHub: [@your-github](https://github.com/your-github)
+- GitHub: [@your-github](https://github.com/Shyam-Narasimha-Tadicharla)
 - LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-linkedin)
 
 ---
